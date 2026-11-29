@@ -63,7 +63,7 @@ const upload = multer({ storage });
 
 // INDEX ROUTE
 router
-    .route("/listings")
+    .route("/")
     .get(
         wrapAsync(listingController.index)
     )
